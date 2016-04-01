@@ -16,11 +16,11 @@ Press Ctrl-Alt-F1 to return to the GUI.
 
 4. Open an issue on this github repository.
 If the problem can still not be identified, please post the following details in the new Issue:
-* The exact steps you took
-* What you expected to happen
-* What actually happened
-* Any error messages that were displayed on screen
-* A copy of the debug log, and/or a copy of the dmesg output.
+ * The exact steps you took
+ * What you expected to happen
+ * What actually happened
+ * Any error messages that were displayed on screen
+ * A copy of the debug log, and/or a copy of the dmesg output.
 
 To capture the debug logs you can do the following:
 Press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry.
