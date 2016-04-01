@@ -8,13 +8,13 @@ PINN is very close to NOOBS, so if the same error occurs with NOOBS then it is m
 
 3. Check the debug log.
 Press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry.
-type `cat /tmp/debug/' and review any log output for anything that might indicate an error.
-If the log is too long, you can browse it using 'less /tmp/debug'.
+type `cat /tmp/debug/` and review any log output for anything that might indicate an error.
+If the log is too long, you can browse it using `less /tmp/debug`.
 Press Ctrl-Alt-F1 to return to the GUI.
 
 4. Check system messages.
 Press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry.
-type `dmesg | less' and review any log output for anything that might indicate an error.
+type `dmesg | less` and review any log output for anything that might indicate an error.
 Press Ctrl-Alt-F1 to return to the GUI.
 
 5. Open an issue on this github repository.
