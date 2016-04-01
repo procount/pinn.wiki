@@ -1,20 +1,23 @@
 If you have problems with PINN, you can try the following steps:
 
-1. Try noobs-lite to see if you get the same problem. 
+1. Remove anything attached to the GPIO pins.
+Certain pins cause NOOBS/PIN to enter a safe rescue mode. To avoid this remove any HATs or other circuitry attached to the GPIO pins. Is this is not possible, edit recovery.cmdline in the first SD card partition and add `disablesafemode` to disable this feature.
+
+2. Try noobs-lite to see if you get the same problem. 
 PINN is very close to NOOBS, so if the same error occurs with NOOBS then it is more likely to be a common NOOBS issue that you should get sorted using the normal NOOBS issue troubleshooting process. Once you are sure it is not NOOBS related, then continue below.
 
-2. Check the debug log.
+3. Check the debug log.
 Press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry.
 type `cat /tmp/debug/' and review any log output for anything that might indicate an error.
 If the log is too long, you can browse it using 'less /tmp/debug'.
 Press Ctrl-Alt-F1 to return to the GUI.
 
-3. Check system messages.
+4. Check system messages.
 Press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry.
 type `dmesg | less' and review any log output for anything that might indicate an error.
 Press Ctrl-Alt-F1 to return to the GUI.
 
-4. Open an issue on this github repository.
+5. Open an issue on this github repository.
 If the problem can still not be identified, please post the following details in the new Issue:
  * The exact steps you took
  * What you expected to happen
