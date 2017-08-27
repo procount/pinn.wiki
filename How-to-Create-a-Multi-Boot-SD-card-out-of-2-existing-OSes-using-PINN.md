@@ -13,6 +13,6 @@ These instructions explain how to create a multi-boot SD card for the Raspberry 
 ## Overall Process
 The overall process that I will cover will have the following general outline. Each step will be documented along the way.
 - Backup the existing OSes
-- Make the backups sutiable for installation by PINN
+- Make the backups suitable for installation by PINN
 - Make a PINN bootable uSD card
 - Use PINN to install the OS backups to the multi-boot card.
