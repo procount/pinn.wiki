@@ -35,20 +35,27 @@ We will start on our PC and fire up Linux. We will be doing a lot of this proced
 
 1. Create a folder called `os/raspbian` in your home folder to store your backup in.  
 $ mkdir -p ~/os/raspbian
-2. Insert your uSD card that has your customised Raspbian OS on it into the USB reader and insert it into a free USB slot of the PC. You need to note what device Linux has assigned it (e.g. `/dev/sdb`) and where it has been mounted (e.g. `/media/<username>/boot` or `/root` etc).</br> Some Linux OSes may automoint the partitions on this SD card, so in this case you can type `mount` to identify the device and where it's partitions have been mounted and skip the next step. For this tutorial, we will assume the SD card is referenced as /dev/sdb with /dev/sdb1 mounted at `/media/<username>/boot` and /dev/sdb2 mounted at `/media/<username>/root`. If yours is mounted at a different location, please replace appropriately in the following steps.
-3. If it has not been auto-mounted, you will need to manually mount the partitions on the device.</br>$ dmesg</br>Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root</br>$ sudo mkdir /media/\<username\>/boot</br>$ sudo mkdir /media/\<username\>/root</br>$ sudo mount /dev/sdb1 /media/\<username\>/boot</br>$ sudo mount /dev/sdb2 /media/\<username\>/root
-4. Now we will take a copy of our SD card and store it in 2 archive files.</br>
-$ cd /media/\<username\>/boot</br>
-$ tar cvpf ~/os/raspbian/boot.tar .</br>
-$ cd /media/\<username\>/root</br>
-$ tar cvpf ~/os/raspbian/root.tar . --exclude=./proc/* --exclude=./sys/* --exclude=./dev/pts/*</br>
-$ cd ~/os/raspbian</br>
-$ xz -9 -e boot.tar</br>
-$ xz -9 -e root.tar</br>
+2. Insert your uSD card that has your customised Raspbian OS on it into the USB reader and insert it into a free USB slot of the PC. You need to note what device Linux has assigned it (e.g. `/dev/sdb`) and where it has been mounted (e.g. `/media/<username>/boot` or `/root` etc).   
+Some Linux OSes may automoint the partitions on this SD card, so in this case you can type `mount` to identify the device and where it's partitions have been mounted and skip the next step. For this tutorial, we will assume the SD card is referenced as /dev/sdb with /dev/sdb1 mounted at `/media/<username>/boot` and /dev/sdb2 mounted at `/media/<username>/root`. If yours is mounted at a different location, please replace appropriately in the following steps.
+3. If it has not been auto-mounted, you will need to manually mount the partitions on the device.   
+$ dmesg   
+Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root   
+$ sudo mkdir /media/\<username\>/boot   
+$ sudo mkdir /media/\<username\>/root   
+$ sudo mount /dev/sdb1 /media/\<username\>/boot   
+$ sudo mount /dev/sdb2 /media/\<username\>/root   
+4. Now we will take a copy of our SD card and store it in 2 archive files.   
+$ cd /media/\<username\>/boot   
+$ tar cvpf ~/os/raspbian/boot.tar .   
+$ cd /media/\<username\>/root   
+$ tar cvpf ~/os/raspbian/root.tar . --exclude=./proc/* --exclude=./sys/* --exclude=./dev/pts/*   
+$ cd ~/os/raspbian   
+$ xz -9 -e boot.tar   
+$ xz -9 -e root.tar   
 You should now have 2 files in `~/os/raspbian` called `boot.tar.xz` and `root.tar.xz`
-* Finally we will remove the Raspbian OS</br>
-$ umount /media/\<username\>boot</br>
-$ umount /media/\<username\>root</br>
+4. Finally we will remove the Raspbian OS   
+$ umount /media/\<username\>boot   
+$ umount /media/\<username\>root   
 and then you may eject and remove the Raspbian OS SD card.
 
 ### Backup Retropie
