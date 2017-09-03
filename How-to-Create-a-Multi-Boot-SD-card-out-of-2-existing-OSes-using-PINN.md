@@ -90,21 +90,21 @@ You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.t
 Now we need to add some meta data files that describe these OSes to PINN so it knows how to install them.
 We shall download some existing meta files for these OSes and then adapt them if necessary.
 
-First, Raspbian:
-$ cd ~/os/raspbian
-$ wget -N "http://downloads.raspberrypi.org/raspbian/os.json"
-$ wget -N "http://downloads.raspberrypi.org/raspbian/Raspbian.png"
-$ wget -N "http://downloads.raspberrypi.org/raspbian/partitions.json"
-$ wget -N "http://downloads.raspberrypi.org/raspbian/marketing.tar"
-$ wget -N "http://downloads.raspberrypi.org/raspbian/partition_setup.sh"
+First, Raspbian:  
+$ cd ~/os/raspbian  
+$ wget -N "http://downloads.raspberrypi.org/raspbian/os.json"  
+$ wget -N "http://downloads.raspberrypi.org/raspbian/Raspbian.png"  
+$ wget -N "http://downloads.raspberrypi.org/raspbian/partitions.json"  
+$ wget -N "http://downloads.raspberrypi.org/raspbian/marketing.tar"  
+$ wget -N "http://downloads.raspberrypi.org/raspbian/partition_setup.sh"  
 
-Then Retropie:
-$ cd ~/os/Retropie2
-$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/os.json",
-$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partitions.json",
-$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/Retropie2.png",
-$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/marketing.tar",
-$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partition_setup.sh",
+Then Retropie:  
+$ cd ~/os/Retropie2  
+$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/os.json"  
+$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partitions.json"  
+$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/Retropie2.png"  
+$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/marketing.tar"  
+$ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partition_setup.sh"  
 
 ## Step 3 - Make a PINN Bootable SD card
 
