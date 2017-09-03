@@ -53,10 +53,9 @@ $ cd ~/os/raspbian
 $ xz -9 -e boot.tar   
 $ xz -9 -e root.tar   
 You should now have 2 files in `~/os/raspbian` called `boot.tar.xz` and `root.tar.xz`
-4. We need to make a note of how much space the OS takes up.
-$ du -h /media/\<username\>boot
-$ du -h /media/\<username\>root
-
+4. We need to make a note of how much space the OS takes up.  
+$ du -h /media/\<username\>boot  
+$ du -h /media/\<username\>root  
 5. Finally we will unmount the Raspbian OS SD card   
 $ umount /media/\<username\>boot   
 $ umount /media/\<username\>root   
@@ -84,6 +83,13 @@ $ cd ~/os/Retropie2
 $ xz -9 -e boot.tar  
 $ xz -9 -e root.tar  
 You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.tar.xz`
+4. We need to make a note of how much space the OS takes up.  
+$ du -h /media/\<username\>boot  
+$ du -h /media/\<username\>root  
+5. Finally we will unmount the retropie OS SD card   
+$ umount /media/\<username\>boot   
+$ umount /media/\<username\>root   
+and then you may eject and remove the retropie OS SD card.
 
 ## Step 2 - Add OS Meta Data
 
