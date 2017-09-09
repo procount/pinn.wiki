@@ -46,8 +46,9 @@ $ sudo mount /dev/sdb1 /media/\<username\>/boot
 $ sudo mount /dev/sdb2 /media/\<username\>/root   
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
 $ cd /media/\<username\>/boot   
-$ tar cvpf ~/os/raspbian/boot.tar .   
+$ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/raspbian/boot.tar .
 $ cd /media/\<username\>/root   
+$ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/raspbian/root.tar .
 $ tar cvpf ~/os/raspbian/root.tar . --exclude=./proc/* --exclude=./sys/* --exclude=./dev/pts/*   
 $ cd ~/os/raspbian   
 $ xz -9 -e boot.tar   
@@ -76,9 +77,9 @@ $ sudo mount /dev/sdb1 /media/\<username\>/boot
 $ sudo mount /dev/sdb2 /media/\<username\>/root
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
 $ cd /media/\<username\>/boot   
-$ tar cvpf ~/os/Retropie2/boot.tar .   
+$ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Retropie2/boot.tar .
 $ cd /media/\<username\>/root   
-$ tar cvpf ~/os/Retropie2/root.tar . --exclude=./proc/* --exclude=./sys/* --exclude=./dev/pts/*  
+$ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Retropie2/root.tar .
 $ cd ~/os/Retropie2  
 $ xz -9 -e boot.tar  
 $ xz -9 -e root.tar  
