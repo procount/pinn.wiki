@@ -17,6 +17,7 @@ The overall process that I will cover will have the following general outline. E
 - Backup the existing OSes
 - Make the backups suitable for installation by PINN
 - Make a PINN bootable uSD card
+- Copy the custom OSes to a new SD card.
 - Use PINN to install the OS backups to the multi-boot card.
 
 ## Step 1 - Backup existing OSes
@@ -34,7 +35,7 @@ First we will backup the Raspbian OS.
 We will start on our PC and fire up Linux. We will be doing a lot of this procedure by the command line, so if you have booted into a desktop environment, launch your normal terminal program (Terminal, LXTerminal or similar). This should drop you into your home directory (/home/\<username\>  or just '~' for short)
 
 1. Create a folder called `os/raspbian` in your home folder to store your backup in.  
-$ mkdir -p ~/os/raspbian
+$ mkdir -p ~/os/Raspbian
 2. Insert your uSD card that has your customised Raspbian OS on it into the USB reader and insert it into a free USB slot of the PC. You need to note what device Linux has assigned it (e.g. `/dev/sdb`) and where it has been mounted (e.g. `/media/<username>/boot` or `/root` etc).   
 Some Linux OSes may automount the partitions on this SD card, so in this case you can type `mount` to identify the device and where it's partitions have been mounted and skip the next step. For this tutorial, we will assume the SD card is referenced as /dev/sdb with /dev/sdb1 mounted at `/media/<username>/boot` and /dev/sdb2 mounted at `/media/<username>/root`. If yours is mounted at a different location, please replace appropriately in the following steps.
 3. If it has not been auto-mounted, you will need to manually mount the partitions on the device.   
@@ -46,14 +47,13 @@ $ sudo mount /dev/sdb1 /media/\<username\>/boot
 $ sudo mount /dev/sdb2 /media/\<username\>/root   
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
 $ cd /media/\<username\>/boot   
-$ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/raspbian/boot.tar .
+$ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Raspbian/boot.tar .
 $ cd /media/\<username\>/root   
-$ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/raspbian/root.tar .
-$ tar cvpf ~/os/raspbian/root.tar . --exclude=./proc/* --exclude=./sys/* --exclude=./dev/pts/*   
-$ cd ~/os/raspbian   
+$ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Raspbian/root.tar .
+$ cd ~/os/Raspbian   
 $ xz -9 -e boot.tar   
 $ xz -9 -e root.tar   
-You should now have 2 files in `~/os/raspbian` called `boot.tar.xz` and `root.tar.xz`
+You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`
 4. We need to make a note of how much space the OS takes up.  
 $ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
@@ -98,12 +98,24 @@ Now we need to add some meta data files that describe these OSes to PINN so it k
 We shall download some existing meta files for these OSes and then adapt them if necessary.
 
 First, Raspbian:  
-$ cd ~/os/raspbian  
+$ cd ~/os/Raspbian  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/os.json"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/Raspbian.png"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/partitions.json"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/marketing.tar"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/partition_setup.sh"  
+
+We need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.
+
+First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:
+$ expr `cat boot.size` / 1024 + 1
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
+
+Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:
+$ expr `cat root.size` / 1024 + 1
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
+
+Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.
 
 Then Retropie:  
 $ cd ~/os/Retropie2  
@@ -113,6 +125,20 @@ $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/Retropie2.
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/marketing.tar"  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partition_setup.sh"  
 
+Similarly, we need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.
+
+First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:
+$ expr `cat boot.size` / 1024 + 1
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
+
+Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:
+$ expr `cat root.size` / 1024 + 1
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
+
+Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.
+
 ## Step 3 - Make a PINN Bootable SD card
 
-## Step 4 - Install the custom backups
+## Step 4 - Copy the custom OSes to a new SD card.
+
+## Step 5 - Install the custom backups
