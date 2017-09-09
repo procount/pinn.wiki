@@ -149,7 +149,7 @@ For <b>Linux</b> users we recommend `gparted` (or the command line version `part
 
 #### Copy the pinn files to your SD card.
 
-- Download **[pinn-lite.zip](http://sourceforge.net/projects/pinn/files/pinn-lite.zip)** from [sourceforge](http://www.sourceforge.net/projects/pinn)
+- Download **[pinn-242i.zip](http://sourceforge.net/projects/pinn/files/testing/pinn-242i.zip)** from [sourceforge](http://www.sourceforge.net/projects/pinn)
 - Extract the files from pinn-lite.zip file onto the SD card. (Windows built-in zip features may have trouble with this file. If so, use another program such as 7zip.)
 
 Please note that in some cases it may extract the files into a folder, if this is the case then please copy across the files from inside the folder rather than the folder itself.
