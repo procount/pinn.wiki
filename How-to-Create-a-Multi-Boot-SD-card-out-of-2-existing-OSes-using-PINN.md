@@ -5,6 +5,8 @@ These instructions explain how to create a multi-boot SD card for the Raspberry 
 
 These instructions can be used to multi-boot more than 2 OSes, or different OSes than the example ones given here. Just adapt the instructions as necessary.
 
+In any of the following instructions, any line beginning with a $ indicates a line that shoudl be typed in by the user (not including the $ symbol, whcih represents the command line prompt)
+
 ## Pre-Requisites
 - 2 existing uSD cards containing 2 OSes (e.g. Raspbian and Retropie)
 - 1 blank uSD card large enough to hold both OSes as a multi-boot SD card
