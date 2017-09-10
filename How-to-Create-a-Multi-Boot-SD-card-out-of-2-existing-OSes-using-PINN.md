@@ -16,8 +16,8 @@ These instructions can be used to multi-boot more than 2 OSes, or different OSes
 The overall process that I will cover will have the following general outline. Each step will be documented along the way.
 - Backup the existing OSes
 - Make the backups suitable for installation by PINN
-- Make a PINN bootable uSD card
 - Copy the custom OSes to a new SD card.
+- Make a PINN bootable uSD card
 - Use PINN to install the OS backups to the multi-boot card.
 
 ## Step 1 - Backup existing OSes
@@ -137,7 +137,9 @@ Whatever this value is, add 100 to it and use it to replace the value of "partit
 
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.
 
-## Step 3 - Make a PINN Bootable SD card
+## Step 3 - Copy the custom OSes to a new SD card.
+
+## Step 4 - Make a PINN Bootable SD card
 
 #### Format your SD card as FAT32
 
@@ -150,11 +152,9 @@ For <b>Linux</b> users we recommend `gparted` (or the command line version `part
 #### Copy the pinn files to your SD card.
 
 - Download **[pinn-242i.zip](http://sourceforge.net/projects/pinn/files/testing/pinn-242i.zip)** from [sourceforge](http://www.sourceforge.net/projects/pinn)
-- Extract the files from pinn-lite.zip file onto the SD card. (Windows built-in zip features may have trouble with this file. If so, use another program such as 7zip.)
-
+- Extract the files from this zip file onto the SD card. (Windows built-in zip features may have trouble with this file. If so, use another program such as 7zip.)
 Please note that in some cases it may extract the files into a folder, if this is the case then please copy across the files from inside the folder rather than the folder itself.
 
-
-## Step 4 - Copy the custom OSes to a new SD card.
+(Ordinarily, you can use the standard [pinn-lite.zip](http://sourceforge.net/projects/pinn/files/pinn-lite.zip), but the v2.4.2i version will also install custom OSes from an ext4 formatted USB memory stick to avoid the 4GB FAT32 filesize limit.)
 
 ## Step 5 - Install the custom backups
