@@ -108,11 +108,11 @@ $ wget -N "http://downloads.raspberrypi.org/raspbian/partition_setup.sh"
 We need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.  
 
 First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
-$ expr `cat boot.size` / 1024 + 1  
+$ expr \`cat boot.size\` / 1024 + 1  
 Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
   
 Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
-$ expr `cat root.size` / 1024 + 1  
+$ expr \`cat root.size\` / 1024 + 1  
 Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
   
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
@@ -128,16 +128,23 @@ $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partition_
 Similarly, we need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.  
 
 First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
-$ expr `cat boot.size` / 1024 + 1  
+$ expr \`cat boot.size\` / 1024 + 1  
 Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
   
 Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
-$ expr `cat root.size` / 1024 + 1  
+$ expr \`cat root.size\` / 1024 + 1  
 Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
   
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
 
 ## Step 3 - Copy the custom OSes to a new SD card.
+
+Having prepared the custom OSes, they now need to be put on a USB stick, or an SD card that can be inserted into a USB SD Card reader. If any of the files in the ~/os/\<osname\> are greater than 4GB in size (the root.tar.xz file is likely to be the largest), then this memory device must be formatted as ext4 and you must use PINN v2.4.2i which has been adapted to support ext4 formatted installation devices. If the installation files are all smaller than 4GB, then the memory device may be formatted as FAT32 and any version of PINN can be used.
+
+So, format your memory device to the appropriate above format and make sure it is large enough to hold all of the files in the ~/os/ folder.  
+
+Now copy the ~/os/ folder and all sub folders to your memory device. Assuming your memory device is mounted at `/media/<username>/usb` you can use the follolwiong command to copy them.
+$ cp -r ~/os/ /media/<username>/usb
 
 ## Step 4 - Make a PINN Bootable SD card
 
