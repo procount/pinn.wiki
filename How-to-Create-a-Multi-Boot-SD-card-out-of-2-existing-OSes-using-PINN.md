@@ -143,8 +143,8 @@ Having prepared the custom OSes, they now need to be put on a USB stick, or an S
 
 So, format your memory device to the appropriate above format and make sure it is large enough to hold all of the files in the ~/os/ folder.  
 
-Now copy the ~/os/ folder and all sub folders to your memory device. Assuming your memory device is mounted at `/media/<username>/usb` you can use the follolwiong command to copy them.
-$ cp -r ~/os/ /media/<username>/usb
+Now copy the ~/os/ folder and all sub folders to your memory device. Assuming your memory device is mounted at `/media/<username>/usb` you can use the following command to copy them.
+$ cp -r ~/os/ /media/\<username\>/usb
 
 ## Step 4 - Make a PINN Bootable SD card
 
