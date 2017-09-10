@@ -104,18 +104,18 @@ $ wget -N "http://downloads.raspberrypi.org/raspbian/Raspbian.png"
 $ wget -N "http://downloads.raspberrypi.org/raspbian/partitions.json"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/marketing.tar"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/partition_setup.sh"  
+  
+We need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.  
 
-We need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.
-
-First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:
-$ expr `cat boot.size` / 1024 + 1
-Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
-
-Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:
-$ expr `cat root.size` / 1024 + 1
-Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
-
-Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.
+First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
+$ expr `cat boot.size` / 1024 + 1  
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
+  
+Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
+$ expr `cat root.size` / 1024 + 1  
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
+  
+Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
 
 Then Retropie:  
 $ cd ~/os/Retropie2  
@@ -125,17 +125,17 @@ $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/Retropie2.
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/marketing.tar"  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partition_setup.sh"  
 
-Similarly, we need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.
+Similarly, we need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.  
 
-First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:
-$ expr `cat boot.size` / 1024 + 1
-Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
-
-Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:
-$ expr `cat root.size` / 1024 + 1
-Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"
-
-Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.
+First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
+$ expr `cat boot.size` / 1024 + 1  
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
+  
+Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
+$ expr `cat root.size` / 1024 + 1  
+Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
+  
+Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
 
 ## Step 3 - Copy the custom OSes to a new SD card.
 
