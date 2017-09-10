@@ -150,6 +150,8 @@ $ cp -r ~/os/ /media/\<username\>/usb
 
 ## Step 4 - Make a PINN Bootable SD card
 
+This step prepares the final SD card where the custom OSes will be installed to, so choose one that is large enough to store all the OSes, so at least as large as the original SD cards added together.
+
 #### Format your SD card as FAT32
 
 For <b>Windows</b> users, we recommend formatting your SD card using the SD Association's Formatting Tool, which can be downloaded from https://www.sdcard.org/downloads/formatter_4/ You will need to set "FORMAT SIZE ADJUSTMENT" option to "ON" in the "Options" menu to ensure that the entire SD card volume is formatted - not just a single partition. For more detailed and beginner-friendly formatting instructions, please refer to http://www.raspberrypi.org/quick-start-guide
@@ -158,7 +160,7 @@ The SD Association's Formatting Tool is also available for <b>Mac</b> users alth
 
 For <b>Linux</b> users we recommend `gparted` (or the command line version `parted`). (Update: Norman Dunbar has written up the following formatting instructions for Linux users: http://qdosmsq.dunbar-it.co.uk/blog/2013/06/NOOBS-for-raspberry-pi/ )
 
-#### Copy the pinn files to your SD card.
+#### Copy the PINN files to your SD card.
 
 - Download **[pinn-242i.zip](http://sourceforge.net/projects/pinn/files/testing/pinn-242i.zip)** from [sourceforge](http://www.sourceforge.net/projects/pinn)
 - Extract the files from this zip file onto the SD card. (Windows built-in zip features may have trouble with this file. If so, use another program such as 7zip.)
@@ -167,3 +169,13 @@ Please note that in some cases it may extract the files into a folder, if this i
 (Ordinarily, you can use the standard [pinn-lite.zip](http://sourceforge.net/projects/pinn/files/pinn-lite.zip), but the v2.4.2i version will also install custom OSes from an ext4 formatted USB memory stick to avoid the 4GB FAT32 filesize limit.)
 
 ## Step 5 - Install the custom backups
+
+Now that all the SD cards are prepared we can move over to the Raspberry Pi and install the OSes.
+
+1. Insert the PINN bootable SD card from step 4 into the SD card slot of the RPi
+2. Insert the memory device with your prepared custom OSes on it from step 3 into one of the USB ports of the RPi
+3. Since you will be installing the custom OSes from a local device, there is no need to use the internet, and in fact PINN may choose a more recent version of the same OS from the internet instead of your custom OS, so it is best to ensure the RPi is not plugged into an ethernet cable and do not configure the wifi.
+4. Boot your RPi. On first boot, PINN will reformat the SD card and when it is finished it will display your two custom OSes.
+5. Select both OSes and install them to yout SD card. This may take a while.
+6. When installation is complete, accept the dialog box and the RPi will reboot.
+7. After rebooting, you will have a boot selection dialog where you can select which of your custom OS you want to boot into.
