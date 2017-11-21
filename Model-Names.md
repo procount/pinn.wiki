@@ -1,3 +1,7 @@
+This data may not be up to date.
+
+It was extracted from the DTS files from https://github.com/raspberrypi/linux/tree/rpi-4.9.y/arch/arm/boot/dts
+
 <table border="1">
 <tr><th>Device Tree</th><th>Model</th></tr>
 <tr><td>bcm2708-rpi-0-w.dts</td><td>Raspberry Pi Zero W</td></tr>
