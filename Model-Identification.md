@@ -1,3 +1,7 @@
+This table may not be up to date as it is just a copy for reference.
+
+Please check the source for updates at https://elinux.org/RPi_HardwareHistory
+
 <table border="1">
 <tr>
 <th> Revision
