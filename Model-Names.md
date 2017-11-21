@@ -1,6 +1,6 @@
-`bcm2708-rpi-b.dts:      model = "Raspberry Pi Model B";  `
-`bcm2708-rpi-b-plus.dts: model = "Raspberry Pi Model B+";  `
-`bcm2708-rpi-cm.dts:     model = "Raspberry Pi Compute Module";  `
+`bcm2708-rpi-b.dts:      model = "Raspberry Pi Model B";`  
+`bcm2708-rpi-b-plus.dts: model = "Raspberry Pi Model B+";`  
+`bcm2708-rpi-cm.dts:     model = "Raspberry Pi Compute Module";`  
 `bcm2709-rpi-2-b.dts:	model = "Raspberry Pi 2 Model B";  `
 `bcm2710-rpi-3-b.dts:	model = "Raspberry Pi 3 Model B";  `
 `bcm2710-rpi-cm3.dts:	model = "Raspberry Pi Compute Module 3";  `
