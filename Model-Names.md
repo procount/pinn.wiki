@@ -7,7 +7,7 @@
 <tr><td>bcm2709-rpi-2-b.dts</td><td>Raspberry Pi 2 Model B</td></tr>
 <tr><td>bcm2710-rpi-3-b.dts</td><td>Raspberry Pi 3 Model B</td></tr>
 <tr><td>bcm2710-rpi-cm3.dts</td><td>Raspberry Pi Compute Module 3</td></tr>
-<tr/>  
+<tr><td></td><td></td></tr>
 <tr><td>bcm2835-rpi-zero</td><td>Raspberry Pi Zero</td></tr>
 <tr><td>bcm2835-rpi-a-plus.dts</td><td>Raspberry Pi Model A+</td></tr>
 <tr><td>bcm2835-rpi-b.dts</td><td>Raspberry Pi Model B</td></tr>
