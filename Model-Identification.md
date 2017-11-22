@@ -30,6 +30,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> Beta Board
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0002
@@ -43,6 +45,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td>
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0003
@@ -56,6 +60,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> Fuses mod and D14 removed
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0004
@@ -69,6 +75,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0005
@@ -82,6 +90,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Qisda)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0006
@@ -95,6 +105,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Egoman)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0007
@@ -108,6 +120,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Egoman)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0008
@@ -121,6 +135,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0009
@@ -134,6 +150,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Qisda)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 000d
@@ -147,6 +165,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Egoman)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 000e
@@ -160,6 +180,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 000f
@@ -188,6 +210,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0011
@@ -201,6 +225,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0012
@@ -214,6 +240,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0013
@@ -227,6 +255,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td>&#160;?
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0014
@@ -240,6 +270,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Embest)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 0015
@@ -253,6 +285,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 256&#160;MB / 512&#160;MB
 </td>
 <td> (Mfg by Embest)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> a01040
@@ -266,6 +300,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> a01041
@@ -294,6 +330,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Embest)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> a22042
@@ -307,6 +345,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Embest)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 900021
@@ -320,6 +360,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 900032
@@ -333,6 +375,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 900092
@@ -346,6 +390,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 900093
@@ -359,6 +405,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 920093
@@ -372,6 +420,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Embest)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> 9000c1
@@ -385,6 +435,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> a02082
@@ -413,6 +465,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Sony)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> a22082
@@ -426,6 +480,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Embest)
+</td> 
+<td> Raspberry Pi
 </td></tr>
 <tr>
 <td> a32082
@@ -439,4 +495,6 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Sony Japan)
+</td> 
+<td> Raspberry Pi
 </td></tr></table>
