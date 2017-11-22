@@ -15,6 +15,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <th> Memory
 </th>
 <th> Notes
+</th>
+<th> Device-Tree Model
 </th></tr>
 <tr>
 <td> Beta
@@ -171,7 +173,9 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 512&#160;MB
 </td>
 <td> (Mfg by Qisda)
-</td></tr>
+</td>
+<td> Raspberry Pi Model B Rev 2
+</td> </tr>
 <tr>
 <td> 0010
 </td>
@@ -275,6 +279,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Sony)
+</td>
+<td> Raspberry Pi 2 Model B Rev 1.1
 </td></tr>
 <tr>
 <td> a21041
@@ -392,6 +398,8 @@ Please check the source for updates at https://elinux.org/RPi_HardwareHistory
 <td> 1&#160;GB
 </td>
 <td> (Mfg by Sony)
+</td>
+<td> Raspberry Pi 3 Model B Rev 1.2
 </td></tr>
 <tr>
 <td> a020a0
