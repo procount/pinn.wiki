@@ -10,7 +10,7 @@ sudo reboot
 
 PINN uses the following partition layout:  
 1 - PINN recovery partition  
-2 - <Extended partition> containing logical partitions 5,6 etc...  
+2 - \<Extended partition\> containing logical partitions 5,6 etc...  
 3 - reserved   
 4 - reserved  
 5 - settings partition for PINN  
