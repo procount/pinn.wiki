@@ -12,7 +12,7 @@ In any of the following instructions, any line beginning with a $ indicates a li
 - 1 blank uSD card large enough to hold both OSes as a multi-boot SD card
 - 1 USB memory stick (or uSD card with USB card reader)
 - a USB uSD card reader
-- a PC running a version of desktop Linux (Ubuntu assumed)
+- a PC running a version of desktop Linux (Ubuntu assumed). _It is possible to use a Raspberry Pi running Raspbian, but due to it's lack of memory, it is advisable to omit the '-9' option from any xz commands, or use gzip instead of xz._
 
 ## Overall Process
 The overall process that I will cover will have the following general outline. Each step will be documented along the way.
