@@ -41,5 +41,5 @@ To ease the capture of debug and system info, I have created a script called sav
 [https://sourceforge.net/projects/pinn/files/testing/savelog/download](https://sourceforge.net/projects/pinn/files/testing/savelog/download).  
 Copy this to PINN's recovery partition. An easy way to do this is to put your SD card in a USB card reader and plug it into your PC, then copy this file onto it. Then pop it back into your RPi and boot PINN.  
 Try to recreate your issue. After it has occurred, press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry. Then at the prompt, type:  
-`/tmp/savelog`  
+`/mnt/savelog`  
 When the prompt returns, you can power down the Rpi, remove the SD card and put it back in your PC's USB card reader. There should be a file called `log` which you can post to help identify the problem.
