@@ -125,8 +125,9 @@ Whatever this value is, add 100 to it and use it to replace the value of "partit
   
 Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
 $ expr \`cat root.size\` / 1024 + 1  
-Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
-  
+Whatever this value is, add 500 to it and use it to replace the value of "partition_size_nominal"  
+(This value of 500 is the minimum additional free space required for the OS to execute. Updating/Upgrading the OS using apt-get etc. may require additional space for it to complete successfully)  
+
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
 
 Then Retropie:  
@@ -145,7 +146,8 @@ Whatever this value is, add 100 to it and use it to replace the value of "partit
   
 Next for the root partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
 $ expr \`cat root.size\` / 1024 + 1  
-Whatever this value is, add 100 to it and use it to replace the value of "partition_size_nominal"  
+Whatever this value is, add 500 to it and use it to replace the value of "partition_size_nominal".  
+(This value of 500 is the minimum additional free space required for the OS to execute. Updating/Upgrading the OS using apt-get etc. may require additional space for it to complete successfully).  
   
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
 
