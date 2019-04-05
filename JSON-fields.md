@@ -10,6 +10,7 @@
 | "name"                      | string         | m  |         |            | Name of the OS (no spaces) (same as os_name)                                                                |
 | "partition_setup"           | url            |    | o       |            | location of partition_setup.sh script                                                                       |
 | "partitions_info"           | url            |    | m       |            | location of partitions.json                                                                                 |
+| "sha512sum/sha256sum/sha1sum/md5sum"  | string     |    |         | o    | Checksum of partition_setup.sh file |
 | "release_date"              | string         | m  | m       |            | Date of release in "YYYY-MM-DD"  format                                                                     |
 | supported_hex_revisions"    | Quoted csv     | o  | o       |            | (deprecated) a list of hex numbers representing the revisions of  RPI models that were suitable             |
 | "supported_models"          | string list    | m  | m       |            | A list of partial model names that are suitable                                                             |
