@@ -10,7 +10,7 @@
 | "name"                      | string         | m  |         |            | Name of the OS (no spaces) (same as os_name)                                                                |
 | "partition_setup"           | url            |    | o       |            | location of partition_setup.sh script                                                                       |
 | "partitions_info"           | url            |    | m       |            | location of partitions.json                                                                                 |
-| "sha512sum/sha256sum/sha1sum/md5sum"  | string     | o  |         |      | Checksum of partition_setup.sh file |
+| "sha512sum/sha256sum/sha1sum/md5sum"  | string     | o  |         |      | Checksum of partition_setup.sh file, or URL of remote checksum file |
 | "release_date"              | string         | m  | m       |            | Date of release in "YYYY-MM-DD"  format                                                                     |
 | supported_hex_revisions"    | Quoted csv     | o  | o       |            | (deprecated) a list of hex numbers representing the revisions of  RPI models that were suitable             |
 | "supported_models"          | string list    | m  | m       |            | A list of partial model names that are suitable                                                             |
@@ -37,7 +37,7 @@
 | "offset_in_sectors"         | integer        |    |         | o          | Force a position to a specific offset in sectors from the beginning of the disk                             |
 | "emptyfs"                   | boolean        |    |         | o          | true = no tarball exists for this partition                                                                 |
 | "requires_label"            | boolean        |    |         | o          | true = Requires a specific partition label |
-| "sha512sum/sha256sum/sha1sum/md5sum"  | string     |    |         | o    | Checksum of partition's main file (.tar.xz) |
+| "sha512sum/sha256sum/sha1sum/md5sum"  | string     |    |         | o    | Checksum of partition's main file (.tar.xz), or URL of remote checksum file |
 | "active"                    | boolean        |    |         | o          | Marks the partition as active in the MBR                                                                    |
 | "mkfs_options"              | string         |    |         | o          | Any additional options required when formatting the partition                                               |
 | }                           |                |    |         |            |                                                                                                             |
