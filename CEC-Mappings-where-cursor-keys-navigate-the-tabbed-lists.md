@@ -6,20 +6,24 @@
             "Key_W":        "CEC_User_Control_Number2",
             "Key_H":        "CEC_User_Control_Number3",
             "Key_N":        "CEC_User_Control_Number4",
-            "Key_Escape":   "CEC_User_Control_Number5"
+            "Key_C":        "CEC_User_Control_Number5",
+            "Key_Escape":   "CEC_User_Control_Number6"
         },
         "Archival": {
             "Key_D":        "CEC_User_Control_Number1",
             "Key_C":        "CEC_User_Control_Number2",
             "Key_N":        "CEC_User_Control_Number3",
-            "Key_F":        "CEC_User_Control_Number4"
+            "Key_F":        "CEC_User_Control_Number4",
+            "Key_T":        "CEC_User_Control_Number5"
         },
         "Maintenance": {
             "Key_E":        "CEC_User_Control_Number1",
             "Key_P":        "CEC_User_Control_Number2",
-            "Key_F":        "CEC_User_Control_Number3",
-            "Key_R":        "CEC_User_Control_Number4",
-            "Key_N":        "CEC_User_Control_Number5"
+            "Key_B":        "CEC_User_Control_Number3",
+            "Key_F":        "CEC_User_Control_Number4",
+            "Key_R":        "CEC_User_Control_Number5",
+            "Key_L":        "CEC_User_Control_Number6",
+            "Key_N":        "CEC_User_Control_Number7"
         },
         "any": {
             "Key_M":        "CEC_User_Control_F2Red",
