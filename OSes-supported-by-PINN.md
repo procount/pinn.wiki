@@ -1,4 +1,4 @@
-<table style='font-family:"Courier New", Courier, monospace; font-size:80%'>
+<table>
 <thead><tr><th title="Field #1">OS name</th>
 <th title="Field #2">Pi0</th>
 <th title="Field #3">Pi1</th>
