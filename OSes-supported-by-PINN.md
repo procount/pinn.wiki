@@ -1,4 +1,4 @@
-<font size="1">
+<font size="7">
 <table class="table table-bordered table-hover table-condensed">
 <thead><tr><th title="Field #1">OS name</th>
 <th title="Field #2">Pi0</th>
