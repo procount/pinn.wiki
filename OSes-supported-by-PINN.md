@@ -1,5 +1,4 @@
-<font size="7">
-<table class="table table-bordered table-hover table-condensed">
+<table class="table table-bordered table-hover table-condensed", style='font-family:"Courier New", Courier, monospace; font-size:80%'>
 <thead><tr><th title="Field #1">OS name</th>
 <th title="Field #2">Pi0</th>
 <th title="Field #3">Pi1</th>
@@ -858,4 +857,3 @@
 <td>21/05/2017</td>
 </tr>
 </tbody></table>
-</font>
