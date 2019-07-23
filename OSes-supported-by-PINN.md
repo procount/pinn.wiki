@@ -18,7 +18,7 @@
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
-<td>Pi4</td>
+<td> </td>
 <td>Raspbian image for Google Assistant projects</td>
 <td>PINN</td>
 <td align="right">3094</td>
@@ -519,6 +519,19 @@
 <td>23/06/2017</td>
 </tr>
 <tr>
+<td>Raspbian</td>
+<td>Pi0</td>
+<td>Pi1</td>
+<td>Pi2</td>
+<td>Pi3</td>
+<td>Pi3+</td>
+<td>Pi4</td>
+<td>A port of Debian Stretch for the Raspberry Pi (Standard desktop version)</td>
+<td>NOOBS</td>
+<td align="right">4545</td>
+<td>23/06/2017</td>
+</tr>
+<tr>
 <td>Raspbian Lite</td>
 <td>Pi0</td>
 <td>Pi1</td>
@@ -538,7 +551,7 @@
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
-<td> </td>
+<td>Pi4</td>
 <td>Raspex with LXDE based on Ubuntu 18.04 LTS</td>
 <td>PINN</td>
 <td align="right">4025</td>
