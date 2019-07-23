@@ -1,3 +1,4 @@
+[size=75]
 <table class="table table-bordered table-hover table-condensed">
 <thead><tr><th title="Field #1">OS name</th>
 <th title="Field #2">Pi0</th>
@@ -857,3 +858,4 @@
 <td>21/05/2017</td>
 </tr>
 </tbody></table>
+[/size]
