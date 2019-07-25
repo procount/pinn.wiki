@@ -454,7 +454,7 @@
 <td>26/09/2017</td>
 </tr>
 <tr>
-<td>picoreplayerAudio</td>
+<td>picoreplayer Audio</td>
 <td>Pi0</td>
 <td>Pi1</td>
 <td>Pi2</td>
