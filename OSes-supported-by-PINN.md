@@ -248,7 +248,7 @@
 <tr>
 <td>Kano_OS</td>
 <td>Pi0</td>
-<td> </td>
+<td>Pi1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
