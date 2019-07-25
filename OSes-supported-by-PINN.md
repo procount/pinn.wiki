@@ -1,7 +1,6 @@
 <table>
 <thead><tr><th title="Field #1">OS name</th>
-<th title="Field #2">Pi0</th>
-<th title="Field #3">Pi1</th>
+<th title="Field #2">Pi0/1</th>
 <th title="Field #4">Pi2</th>
 <th title="Field #5">Pi3</th>
 <th title="Field #6">Pi3+</th>
@@ -11,10 +10,10 @@
 <th title="Field #10">Min Size</th>
 <th title="Field #11">Date Added</th>
 </tr></thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>AIYprojects</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -26,8 +25,7 @@
 </tr>
 <tr>
 <td>Amibian</td>
-<td>Pi0</td>
-<td> </td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -39,8 +37,7 @@
 </tr>
 <tr>
 <td>Arch1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -53,7 +50,6 @@
 <tr>
 <td>Arch2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -65,8 +61,7 @@
 </tr>
 <tr>
 <td>batocera_RPi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -78,7 +73,6 @@
 </tr>
 <tr>
 <td>batocera_RPi2</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -93,7 +87,6 @@
 <td>CentOS_RPi3</td>
 <td> </td>
 <td> </td>
-<td> </td>
 <td>Pi3</td>
 <td> </td>
 <td> </td>
@@ -104,8 +97,7 @@
 </tr>
 <tr>
 <td>CStemBian</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -117,8 +109,7 @@
 </tr>
 <tr>
 <td>Data Partition</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -130,8 +121,7 @@
 </tr>
 <tr>
 <td>DietPi</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -143,7 +133,6 @@
 </tr>
 <tr>
 <td>FedBerry</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -158,7 +147,6 @@
 <td>Flint OS</td>
 <td> </td>
 <td> </td>
-<td> </td>
 <td>Pi3</td>
 <td> </td>
 <td> </td>
@@ -169,7 +157,6 @@
 </tr>
 <tr>
 <td>gentoo64</td>
-<td> </td>
 <td> </td>
 <td> </td>
 <td>Pi3</td>
@@ -184,7 +171,6 @@
 <td>gentoo64pt</td>
 <td> </td>
 <td> </td>
-<td> </td>
 <td>Pi3</td>
 <td>Pi3+</td>
 <td> </td>
@@ -195,8 +181,7 @@
 </tr>
 <tr>
 <td>Gladys</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -208,8 +193,7 @@
 </tr>
 <tr>
 <td>hypriotos</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -221,8 +205,7 @@
 </tr>
 <tr>
 <td>kali1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -235,7 +218,6 @@
 <tr>
 <td>kali2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -247,8 +229,7 @@
 </tr>
 <tr>
 <td>Kano_OS</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -260,8 +241,7 @@
 </tr>
 <tr>
 <td>Lakka_RPi</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -274,7 +254,6 @@
 <tr>
 <td>Lakka_RPi2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -286,8 +265,7 @@
 </tr>
 <tr>
 <td>lede2RPi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -300,7 +278,6 @@
 <tr>
 <td>lede2RPi2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -312,8 +289,7 @@
 </tr>
 <tr>
 <td>LibreELEC_RPi</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -325,7 +301,6 @@
 </tr>
 <tr>
 <td>LibreELEC_RPi2</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -342,7 +317,6 @@
 <td> </td>
 <td> </td>
 <td> </td>
-<td> </td>
 <td>Pi4</td>
 <td>LibreELEC is a fast and user-friendly Kodi Entertainment Center distribution.</td>
 <td>NOOBS</td>
@@ -351,7 +325,6 @@
 </tr>
 <tr>
 <td>lineage</td>
-<td> </td>
 <td> </td>
 <td> </td>
 <td>Pi3</td>
@@ -364,8 +337,7 @@
 </tr>
 <tr>
 <td>openelec_rpi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -377,7 +349,6 @@
 </tr>
 <tr>
 <td>openelec_rpi2</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -391,7 +362,6 @@
 <tr>
 <td>OpenPlotter</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -403,8 +373,7 @@
 </tr>
 <tr>
 <td>OSMC_Pi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -417,7 +386,6 @@
 <tr>
 <td>OSMC_Pi2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -429,8 +397,7 @@
 </tr>
 <tr>
 <td>Pi MusicBox</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -442,8 +409,7 @@
 </tr>
 <tr>
 <td>picoreplayer</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -455,8 +421,7 @@
 </tr>
 <tr>
 <td>picoreplayer Audio</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -468,7 +433,6 @@
 </tr>
 <tr>
 <td>PiTop</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -482,7 +446,6 @@
 <tr>
 <td>quirky</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -494,8 +457,7 @@
 </tr>
 <tr>
 <td>raspberry-vi</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -507,8 +469,7 @@
 </tr>
 <tr>
 <td>Raspbian</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -520,8 +481,7 @@
 </tr>
 <tr>
 <td>Raspbian</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -533,8 +493,7 @@
 </tr>
 <tr>
 <td>Raspbian Lite</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -547,7 +506,6 @@
 <tr>
 <td>Raspex</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -559,8 +517,7 @@
 </tr>
 <tr>
 <td>RasPlex_RPi</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -573,7 +530,6 @@
 <tr>
 <td>RasPlex_RPi2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -585,8 +541,7 @@
 </tr>
 <tr>
 <td>recalboxOS-rpi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -599,7 +554,6 @@
 <tr>
 <td>recalboxOS-rpi2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -611,8 +565,7 @@
 </tr>
 <tr>
 <td>resinOS_RPi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -625,7 +578,6 @@
 <tr>
 <td>resinOS_RPi2</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -637,8 +589,7 @@
 </tr>
 <tr>
 <td>Retropie1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -650,7 +601,6 @@
 </tr>
 <tr>
 <td>Retropie2</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -665,7 +615,6 @@
 <td>RetroX Frambu</td>
 <td> </td>
 <td> </td>
-<td> </td>
 <td>Pi3</td>
 <td> </td>
 <td> </td>
@@ -676,8 +625,7 @@
 </tr>
 <tr>
 <td>RISC OS</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td> </td>
 <td> </td>
@@ -691,7 +639,6 @@
 <td>rtandroid</td>
 <td> </td>
 <td> </td>
-<td> </td>
 <td>Pi3</td>
 <td> </td>
 <td> </td>
@@ -702,8 +649,7 @@
 </tr>
 <tr>
 <td>Screenly OSE</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -716,7 +662,6 @@
 <tr>
 <td>solydx</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -728,8 +673,7 @@
 </tr>
 <tr>
 <td>TLXOS</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -742,7 +686,6 @@
 <tr>
 <td>ubuntuMate 1604LTS</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -754,8 +697,7 @@
 </tr>
 <tr>
 <td>void1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -767,8 +709,7 @@
 </tr>
 <tr>
 <td>void1_musl</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -780,7 +721,6 @@
 </tr>
 <tr>
 <td>void2</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
@@ -794,7 +734,6 @@
 <tr>
 <td>void2_musl</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -806,8 +745,7 @@
 </tr>
 <tr>
 <td>Volumio</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
@@ -820,7 +758,6 @@
 <tr>
 <td>Windows 10 IoT Core</td>
 <td> </td>
-<td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
 <td> </td>
@@ -832,8 +769,7 @@
 </tr>
 <tr>
 <td>XBian_RPi1</td>
-<td>Pi0</td>
-<td>Pi1</td>
+<td>Pi0/1</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -845,7 +781,6 @@
 </tr>
 <tr>
 <td>XBian_RPi3</td>
-<td> </td>
 <td> </td>
 <td>Pi2</td>
 <td>Pi3</td>
