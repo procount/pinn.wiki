@@ -740,7 +740,7 @@
 <td>21/05/2017</td>
 </tr>
 <tr>
-<td>ubuntuMate1604LTS</td>
+<td>ubuntuMate 1604LTS</td>
 <td> </td>
 <td> </td>
 <td>Pi2</td>
