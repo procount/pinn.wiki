@@ -161,21 +161,21 @@
 <td> </td>
 <td>Pi3</td>
 <td>Pi3+</td>
-<td> </td>
-<td>64-bit Gentoo Linux for the RPi3, with Xfce4 desktop</td>
-<td>PINN</td>
+<td>Pi4</td>
+<td>64-bit Gentoo Linux v1.5.1 for the RPi4 and RPi3, with Xfce4 desktop</td>
+<td>Sakaki</td>
 <td align="right">6968</td>
 <td>21/08/2017</td>
 </tr>
 <tr>
-<td>gentoo64pt</td>
+<td>gentoo64lite</td>
 <td> </td>
 <td> </td>
 <td>Pi3</td>
 <td>Pi3+</td>
-<td> </td>
-<td>64-bit Gentoo Linux for the Pi-Top, with Xfce4 desktop</td>
-<td>PINN</td>
+<td>Pi4</td>
+<td>64-bit Gentoo Linux v1.5.1 for the RPi4 and RPi3, CLI only</td>
+<td>Sakaki</td>
 <td align="right">6968</td>
 <td>21/08/2017</td>
 </tr>
