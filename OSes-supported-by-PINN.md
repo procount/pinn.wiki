@@ -165,7 +165,7 @@
 <td>64-bit Gentoo Linux v1.5.1 for the RPi4 and RPi3, with Xfce4 desktop</td>
 <td>Sakaki</td>
 <td align="right">6968</td>
-<td>21/08/2017</td>
+<td>01/09/2019</td>
 </tr>
 <tr>
 <td>gentoo64lite</td>
@@ -177,7 +177,7 @@
 <td>64-bit Gentoo Linux v1.5.1 for the RPi4 and RPi3, CLI only</td>
 <td>Sakaki</td>
 <td align="right">6968</td>
-<td>21/08/2017</td>
+<td>01/09/2019</td>
 </tr>
 <tr>
 <td>Gladys</td>
