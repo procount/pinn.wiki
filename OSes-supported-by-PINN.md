@@ -124,8 +124,8 @@
 <td>Pi0/1</td>
 <td>Pi2</td>
 <td>Pi3</td>
-<td> </td>
-<td> </td>
+<td>Pi3+</td>
+<td>Pi4</td>
 <td>Highly optimized minimal Debian OS</td>
 <td>Matt Huisman</td>
 <td align="right">1568</td>
@@ -749,7 +749,7 @@
 <td>Pi2</td>
 <td>Pi3</td>
 <td>Pi3+</td>
-<td> </td>
+<td>Pi4</td>
 <td>Volumio is an open source audiophile music player</td>
 <td>Matt Huisman</td>
 <td align="right">2812</td>
