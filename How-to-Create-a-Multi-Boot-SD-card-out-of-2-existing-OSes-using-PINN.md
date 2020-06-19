@@ -130,6 +130,10 @@ Whatever this value is, add 500 to it and use it to replace the value of "partit
 
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
 
+Later versions of PINN support optional checksums for security. If you don't want to use these, you should delete any sha256sum lines from os.json and partitions.json, making sure to respect the JSON file syntax by possibly removing the trailing comma on the previous line.
+
+If you do want to add checksums, you can checksum partition_setup.sh by issuing `sha256sum partition_setup.sh` and copying the resultant hash to the sha256sum line in os.json. Repeat this for each of the tar.xz files adn copy the resultant hash file to the appropriate sha256sum in partitions.json. 
+
 Then Retropie:  
 $ cd ~/os/Retropie2  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/os.json"  
@@ -150,6 +154,8 @@ Whatever this value is, add 500 to it and use it to replace the value of "partit
 (This value of 500 is the minimum additional free space required for the OS to execute. Updating/Upgrading the OS using apt-get etc. may require additional space for it to complete successfully).  
   
 Note the spaces and punctuation of backticks in the above expressions which are not quotes or apostrophes.  
+
+See the above section relating to checksums if you want to update or remove them.
 
 ## Step 3 - Copy the custom OSes to a new SD card.
 
