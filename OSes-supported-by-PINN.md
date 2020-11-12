@@ -443,6 +443,20 @@
 <td align="right">4999</td>
 <td>21/05/2017</td>
 </tr>
+
+<tr>
+<td>PlayPiper</td>
+<td> </td>
+<td>Pi2</td>
+<td>Pi3</td>
+<td>Pi3+</td>
+<td>Pi4</td>
+<td>PlayPiper v2.6.0</td>
+<td>PINN</td>
+<td align="right">xxx</td>
+<td>11/11/2020</td>
+</tr>
+
 <tr>
 <td>quirky</td>
 <td> </td>
@@ -683,6 +697,20 @@
 <td align="right">2080</td>
 <td>21/05/2017</td>
 </tr>
+
+<tr>
+<td>ubuntu 20.10 64bit Desktop</td>
+<td> </td>
+<td>Pi2</td>
+<td>Pi3</td>
+<td>Pi3+</td>
+<td>Pi4</td>
+<td>Ubuntu 20.10 64</td>
+<td>PINN</td>
+<td align="right">xxxx</td>
+<td>08/11/2020</td>
+</tr>
+
 <tr>
 <td>ubuntuMate 1604LTS</td>
 <td> </td>
@@ -695,6 +723,20 @@
 <td align="right">4574</td>
 <td>21/05/2017</td>
 </tr>
+
+<tr>
+<td>ubuntuMate 20.10 64bit</td>
+<td> </td>
+<td>Pi2</td>
+<td>Pi3</td>
+<td>Pi3+</td>
+<td>Pi4</td>
+<td>Ubuntu Mate 20.10 64</td>
+<td>PINN</td>
+<td align="right">xxxx</td>
+<td>08/11/2020</td>
+</tr>
+
 <tr>
 <td>void1</td>
 <td>Pi0/1</td>
