@@ -57,8 +57,10 @@ Look for the recent logs at the end of the dmesg output to identify the name of 
 $ sudo mkdir /media/\<username\>/boot   
 $ sudo mkdir /media/\<username\>/root   
 $ sudo mount /dev/sdb1 /media/\<username\>/boot   
-$ sudo mount /dev/sdb2 /media/\<username\>/root   
+$ sudo mount /dev/sdb2 /media/\<username\>/root  
+``` 
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
+```
 $ cd /media/\<username\>/boot   
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Raspbian/boot.tar .
 $ cd /media/\<username\>/root   
@@ -68,12 +70,12 @@ $ xz -9 -e boot.tar
 $ xz -9 -e root.tar   
 ```
 You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`
-4. We need to make a note of how much space the OS takes up.  
+5. We need to make a note of how much space the OS takes up.  
 ```
 $ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
 ```
-5. Finally we will unmount the Raspbian OS SD card   
+6. Finally we will unmount the Raspbian OS SD card   
 ```
 $ umount /media/\<username\>boot   
 $ umount /media/\<username\>root   
