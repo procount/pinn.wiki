@@ -53,6 +53,7 @@ Some Linux OSes may automount the partitions on this SD card, so in this case yo
 3. If it has not been auto-mounted, you will need to manually mount the partitions on the device.   
 $ dmesg   
 Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root   
+```
 $ sudo mkdir /media/\<username\>/boot   
 $ sudo mkdir /media/\<username\>/root   
 $ sudo mount /dev/sdb1 /media/\<username\>/boot   
@@ -65,13 +66,16 @@ $ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Raspbi
 $ cd ~/os/Raspbian   
 $ xz -9 -e boot.tar   
 $ xz -9 -e root.tar   
+```
 You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`
 4. We need to make a note of how much space the OS takes up.  
+```
 $ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
 5. Finally we will unmount the Raspbian OS SD card   
 $ umount /media/\<username\>boot   
 $ umount /media/\<username\>root   
+```
 and then you may eject and remove the Raspbian OS SD card.
 
 ### Backup Retropie
