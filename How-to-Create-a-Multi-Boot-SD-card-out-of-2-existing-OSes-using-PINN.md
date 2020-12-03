@@ -72,7 +72,9 @@ You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.ta
 ```
 $ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
+```
 5. Finally we will unmount the Raspbian OS SD card   
+```
 $ umount /media/\<username\>boot   
 $ umount /media/\<username\>root   
 ```
@@ -89,9 +91,12 @@ $ mkdir -p ~/os/Retropie2
 $ dmesg   
 Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root  
 (we will assume the `/media/<username>/boot` and`/media/<username>/root` folders still exist from backing up Raspbian)   
+```
 $ sudo mount /dev/sdb1 /media/\<username\>/boot   
 $ sudo mount /dev/sdb2 /media/\<username\>/root
+```
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
+```
 $ cd /media/\<username\>/boot   
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Retropie2/boot.tar .
 $ cd /media/\<username\>/root   
@@ -99,13 +104,18 @@ $ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Retrop
 $ cd ~/os/Retropie2  
 $ xz -9 -e boot.tar  
 $ xz -9 -e root.tar  
+```
 You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.tar.xz`
 4. We need to make a note of how much space the OS takes up.  
+```
 $ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
+```
 5. Finally we will unmount the retropie OS SD card   
+```
 $ umount /media/\<username\>boot   
 $ umount /media/\<username\>root   
+```
 and then you may eject and remove the retropie OS SD card.
 
 ## Step 2 - Add OS Meta Data
@@ -114,13 +124,14 @@ Now we need to add some meta data files that describe these OSes to PINN so it k
 We shall download some existing meta files for these OSes and then adapt them if necessary.
 
 First, Raspbian:  
+```
 $ cd ~/os/Raspbian  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/os.json"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/Raspbian.png"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/partitions.json"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/marketing.tar"  
 $ wget -N "http://downloads.raspberrypi.org/raspbian/partition_setup.sh"  
-  
+```  
 We need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.  
 
 First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
@@ -139,13 +150,14 @@ Later versions of PINN support optional checksums for security. If you don't wan
 If you do want to add checksums, you can checksum partition_setup.sh by issuing `sha256sum partition_setup.sh` and copying the resultant hash to the sha256sum line in os.json. Repeat this for each of the tar.xz files adn copy the resultant hash file to the appropriate sha256sum in partitions.json. 
 
 Then Retropie:  
+```
 $ cd ~/os/Retropie2  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/os.json"  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partitions.json"  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/Retropie2.png"  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/marketing.tar"  
 $ wget -N "http://downloads.sourceforge.net/project/pinn/os/Retropie2/partition_setup.sh"  
-
+```
 Similarly, we need to modify partitions.json and edit the values for "partition_size_nominal" and "uncompressed_tarball_size" for each of the boot and root partitions, so 4 values in total.  
 
 First in the boot partition, replace the value of "uncompressed_tarball_size" with the value produced from:  
