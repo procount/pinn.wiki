@@ -113,7 +113,7 @@ You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.t
 $ sudo du -BK -s /media/<username>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/<username>/root | cut -d"K" -f1 >root.size  
 ```
-5. Finally we will unmount the retropie OS SD card   
+6. Finally we will unmount the retropie OS SD card   
 ```
 $ umount /media/<username>/boot   
 $ umount /media/<username>/root   
