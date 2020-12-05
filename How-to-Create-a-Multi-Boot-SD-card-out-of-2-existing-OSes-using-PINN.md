@@ -69,7 +69,7 @@ $ cd ~/os/Raspbian
 $ xz -9 -e boot.tar   
 $ xz -9 -e root.tar   
 ```
-You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`
+You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`   
 5. We need to make a note of how much space the OS takes up.  
 ```
 $ sudo du -BK -s /media/<username>/boot | cut -d"K" -f1 >boot.size  
