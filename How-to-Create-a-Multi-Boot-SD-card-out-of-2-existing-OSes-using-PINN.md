@@ -107,8 +107,8 @@ $ cd ~/os/Retropie2
 $ xz -9 -e boot.tar  
 $ xz -9 -e root.tar  
 ```
-You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.tar.xz`
-4. We need to make a note of how much space the OS takes up.  
+You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.tar.xz`  
+5. We need to make a note of how much space the OS takes up.  
 ```
 $ sudo du -BK -s /media/<username>/boot | cut -d"K" -f1 >boot.size  
 $ sudo du -BK -s /media/<username>/root | cut -d"K" -f1 >root.size  
