@@ -55,7 +55,7 @@ $ dmesg
 Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root   
 ```
 $ sudo mkdir /media/<username>/boot   
-$ sudo mkdir /media/\username>/root   
+$ sudo mkdir /media/<username>/root   
 $ sudo mount /dev/sdb1 /media/<username>/boot   
 $ sudo mount /dev/sdb2 /media/<username>/root  
 ``` 
@@ -77,8 +77,8 @@ $ sudo du -BK -s /media/<username>/root | cut -d"K" -f1 >root.size
 ```
 6. Finally we will unmount the Raspbian OS SD card   
 ```
-$ umount /media/<usernam\>boot   
-$ umount /media/<username>root   
+$ umount /media/<username>/boot   
+$ umount /media/<username>/root   
 ```
 and then you may eject and remove the Raspbian OS SD card.
 
@@ -94,8 +94,8 @@ $ dmesg
 Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root  
 (we will assume the `/media/<username>/boot` and`/media/<username>/root` folders still exist from backing up Raspbian)   
 ```
-$ sudo mount /dev/sdb1 /media/\<username\>/boot   
-$ sudo mount /dev/sdb2 /media/\<username\>/root
+$ sudo mount /dev/sdb1 /media/<username>/boot   
+$ sudo mount /dev/sdb2 /media/<username>/root
 ```
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
 ```
