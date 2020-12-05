@@ -54,16 +54,16 @@ Some Linux OSes may automount the partitions on this SD card, so in this case yo
 $ dmesg   
 Look for the recent logs at the end of the dmesg output to identify the name of the most recently added device. You then need to create a mountpoint for each partition on the device. We will assume the device has been assigned `/dev/sdb` and has 2 partitions (`/dev/sdb1` and `/dev/sdb2`) named boot and root   
 ```
-$ sudo mkdir /media/\<username\>/boot   
-$ sudo mkdir /media/\<username\>/root   
-$ sudo mount /dev/sdb1 /media/\<username\>/boot   
-$ sudo mount /dev/sdb2 /media/\<username\>/root  
+$ sudo mkdir /media/<username>/boot   
+$ sudo mkdir /media/\username>/root   
+$ sudo mount /dev/sdb1 /media/<username>/boot   
+$ sudo mount /dev/sdb2 /media/<username>/root  
 ``` 
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
 ```
-$ cd /media/\<username\>/boot   
+$ cd /media/<username>/boot   
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Raspbian/boot.tar .
-$ cd /media/\<username\>/root   
+$ cd /media/<username>/root   
 $ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Raspbian/root.tar .
 $ cd ~/os/Raspbian   
 $ xz -9 -e boot.tar   
@@ -72,13 +72,13 @@ $ xz -9 -e root.tar
 You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`
 5. We need to make a note of how much space the OS takes up.  
 ```
-$ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
-$ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
+$ sudo du -BK -s /media/<username>/boot | cut -d"K" -f1 >boot.size  
+$ sudo du -BK -s /media/<username>/root | cut -d"K" -f1 >root.size  
 ```
 6. Finally we will unmount the Raspbian OS SD card   
 ```
-$ umount /media/\<username\>boot   
-$ umount /media/\<username\>root   
+$ umount /media/<usernam\>boot   
+$ umount /media/<username>root   
 ```
 and then you may eject and remove the Raspbian OS SD card.
 
@@ -99,9 +99,9 @@ $ sudo mount /dev/sdb2 /media/\<username\>/root
 ```
 4. Now we will take a copy of our SD card and store it in 2 archive files.   
 ```
-$ cd /media/\<username\>/boot   
+$ cd /media/<username>/boot   
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Retropie2/boot.tar .
-$ cd /media/\<username\>/root   
+$ cd /media/<username>/root   
 $ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Retropie2/root.tar .
 $ cd ~/os/Retropie2  
 $ xz -9 -e boot.tar  
@@ -110,13 +110,13 @@ $ xz -9 -e root.tar
 You should now have 2 files in `~/os/Retropie2` called `boot.tar.xz` and `root.tar.xz`
 4. We need to make a note of how much space the OS takes up.  
 ```
-$ sudo du -BK -s /media/\<username\>/boot | cut -d"K" -f1 >boot.size  
-$ sudo du -BK -s /media/\<username\>/root | cut -d"K" -f1 >root.size  
+$ sudo du -BK -s /media/<username>/boot | cut -d"K" -f1 >boot.size  
+$ sudo du -BK -s /media/<username>/root | cut -d"K" -f1 >root.size  
 ```
 5. Finally we will unmount the retropie OS SD card   
 ```
-$ umount /media/\<username\>boot   
-$ umount /media/\<username\>root   
+$ umount /media/<username>/boot   
+$ umount /media/<username>/root   
 ```
 and then you may eject and remove the retropie OS SD card.
 
