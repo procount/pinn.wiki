@@ -198,11 +198,9 @@ For <b>Linux</b> users we recommend `gparted` (or the command line version `part
 
 #### Copy the PINN files to your SD card.
 
-- Download **[pinn-242i.zip](http://sourceforge.net/projects/pinn/files/testing/pinn-242i.zip)** from [sourceforge](http://www.sourceforge.net/projects/pinn)
+- Download **[pinn-lite.zip](http://sourceforge.net/projects/pinn/files/pinn-lite.zip)** from [sourceforge](http://www.sourceforge.net/projects/pinn)
 - Extract the files from this zip file onto the SD card. (Windows built-in zip features may have trouble with this file. If so, use another program such as 7zip.)
 Please note that in some cases it may extract the files into a folder, if this is the case then please copy across the files from inside the folder rather than the folder itself.
-
-(Ordinarily, you can use the standard [pinn-lite.zip](http://sourceforge.net/projects/pinn/files/pinn-lite.zip), but the v2.4.2i version will also install custom OSes from an ext4 formatted USB memory stick to avoid the 4GB FAT32 filesize limit.)
 
 ## Step 5 - Install the custom backups
 
