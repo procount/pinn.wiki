@@ -64,11 +64,14 @@ $ sudo mount /dev/sdb2 /media/<username>/root
 $ cd /media/<username>/boot   
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Raspbian/boot.tar .
 $ cd /media/<username>/root   
+$ sudo find . -type s -exec rm {} \;
 $ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Raspbian/root.tar .
 $ cd ~/os/Raspbian   
 $ xz -9 -e boot.tar   
 $ xz -9 -e root.tar   
 ```
+Note the command `sudo find . -type s -exec rm {} \;` The purpose of this command is to remove any socket files on the image which cannot be backed up by bsdtar and can cause restoration problems.
+
 You should now have 2 files in `~/os/Raspbian` called `boot.tar.xz` and `root.tar.xz`   
 5. We need to make a note of how much space the OS takes up.  
 ```
@@ -102,7 +105,8 @@ $ sudo mount /dev/sdb2 /media/<username>/root
 $ cd /media/<username>/boot   
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Retropie2/boot.tar .
 $ cd /media/<username>/root   
-$ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Retropie2/root.tar .
+$ sudo find . -type s -exec rm {} \;  
+$ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Retropie2/root.tar .  
 $ cd ~/os/Retropie2  
 $ xz -9 -e boot.tar  
 $ xz -9 -e root.tar  
