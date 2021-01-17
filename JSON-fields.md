@@ -79,6 +79,8 @@ This allows PINN to provide an estimate of installation time when installing.
 
 # partitions.json
 
+This file contains the detailed information about each partition of an OS, so that PINN may allocate enough space, create and format them.
+
 ## partitions (Struct list) [m]
 The main entry in this file is "partitions" which is a list of structures, one for each partition. Each partition can contain the following fields.
 
