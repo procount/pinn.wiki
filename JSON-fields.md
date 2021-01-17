@@ -22,8 +22,8 @@ This is an important field as it is used as the default basename of other OS ins
 ## description (string) [m]
 This contains a short description of the OS.  Please make it as short as possible, because there is limited space on the installation menu to display it.
 
-## icon (url) [o]
-The icon must be a 40x40 png file. The icon name is normally found by appending ".png" to the base os name and searching in the same location as the os.json file itself. It can be located elsewhere using this field to provide a URL, but this requires the user to have an internet connection when installing. The icon filename must match the os_name and name fields)
+## icon (string) [o]
+The icon must be a 40x40 png file. The icon name is normally found by appending ".png" to the base os name and searching in the same location as the os.json file itself. 
 
 ## release_date (string) [m]
 Date of release in "YYYY-MM-DD" format. If an OS is available from various sources (Sd card, USB, various internet repositories etc), PINN will use the release date to pick the latest one. If the same release date is available from different sources, local versions will be preferred over any remote versions for speed of installation.
@@ -78,24 +78,25 @@ This allows PINN to provide an estimate of installation time when installing.
 -----
 
 # partitions.json
-tbd
-## partitions (Struct list) [m]
-A list of structured information, one for each partition
 
-## label (string)[m]
-Name of partition (pay attention to OS limitations of case and length)
+## partitions (Struct list) [m]
+The main entry in this file is "partitions" which is a list of structures, one for each partition. Each partition can contain the following fields.
+
+## label (string) [m]
+Name of partition (pay attention to OS limitations of case and length). Please do not include spaces.
 
 ## filesystem_type (string) [m]
 The type of filesystem to be created: "raw","fat","ext4","ntfs","partclone","unformatted","swap"
 
 ## partition_size_nominal (integer) [m]
-Minium size in MiB of partition to create
+This is the minimum size in MiB that is required to create this partition. This is normally the amount of size needed for all the data file content, plus perhaps 100MB for a boot partition, or 400MB for a root partition. This may not be sufficient space to allow the OS to be upgraded, or run properly, so add more if necessary.
 
-## want_maximised (boolean)[m]
-false = partition will be partition_size_nominal in size. True = Remaining free space will be added equally
+## want_maximised (boolean) [m]
+This setting indicates if any free drive space will be shared with this partition.  
+false = partition will be partition_size_nominal in size. True = Remaining free space will be added equally to all such partitions.
 
 ## uncompressed_tarball_size (integer) [m]
-Size of tarball (in MiB) before compression
+Size of tarball (in MiB) before compression. This is typically also the total size of the data file content in this partition.
                                                                  |
 ## partition_type (string) [o]
 Hex code of partition type for parted. (Only needed to override the default)
@@ -110,10 +111,11 @@ Force a position to a specific offset in sectors from the beginning of the disk
 true = no tarball exists for this partition
 
 ## requires_label (boolean) [o]
-true = Requires a specific partition label
+Certain OSes (e.g. some Ubuntu) reference their partitions by name, instead of by device or partuuid. Set this to true to force PINN to use the specific partition labels instead of partuuid. This will prevent PINN being able to install multiple copies of that OS.
 
 ## sha512sum/sha256sum/sha1sum/md5sum (string) [o]
-Checksum of partition's main file (.tar.xz), or URL of remote checksum file |
+Checksum of partition's main file (.tar.xz), or URL of remote checksum file.
+
 ## active (boolean)[o]
 Marks the partition as active in the MBR
 
@@ -123,46 +125,48 @@ Any additional options required when formatting the partition
 -----
 
 # os_list.json
-This file lists the main 
+It is not feasible for PINN to scan remote repositories to find os.json files, so each repository contains a single os_list_v3.json file that includes  summary information about each OS. This is typically an excerpt from the OS's os.json and partitions.json files and should match the same information. However, on installation, PINN will locate the os.json and partitions.json files and use those in preference.
 
 ## description (string) [m]
-Describes the OS
+This contains a short description of the OS.  Please make it as short as possible, because there is limited space on the installation menu to display it.
 
-## feature_level (integer) [o](deprecated)
-a decimal number representing a set of bit flags to indicate which RPI models were suitable
+## feature_level (integer) [o] (deprecated)
+a decimal number representing a set of bit flags to indicate which RPI models were suitable. This is no longer used. Use supported_models instead.
 
 ## icon (url) [m]
-location of icon.png file (file name must be the same as the os_name and name fields)
+The icon must be a 40x40 png file with the same name as the os_name and name fields. This URL indicates where the icon file can be downloaded from. PINN maintains a cache of icons to speed up the boot time, but first boot may be a bit longer as it need to download each one.
 
 ## nominal_size (integer) [m]
-Sum of partition_size_nominal of all partitions in MiB
+Sum of partition_size_nominal of all partitions in MiB.
+When installing multiple OSes to a drive, the nominal_sizes of each OS are summed to see if they will fit on the available space. The nominal size is normally a bare minimum size for installation, which typically only has about 400MB free space. This may not be sufficient to upgrade the OS or run it efficiently. 
 
 ## supported_hex_revisions (quoted csv) [o] (deprecated) 
-a list of hex numbers representing the revisions of  RPI models that were suitable
+a list of hex numbers representing the revisions of RPI models that were suitable. This is no longer used. Use supported_models instead.
 
 ## release_date (string) [m]
-Date of release in "YYYY-MM-DD"  format
+Date of release in "YYYY-MM-DD" format. If an OS is available from various sources (Sd card, USB, various internet repositories etc), PINN will use the release date to pick the latest one. If the same release date is available from different sources, local versions will be preferred over any remote versions for speed of installation.
 
 ## supported_models (string list) [m]
-A list of partial model names that are suitable
+A list of partial model names that are suitable. Each supported model string is compared against the current Raspberry Pi Model number to see if it is included as a sub-string. If it is, it is marked as being suitable. The user can override this using the show_all parameter in PINN to show all OSes regardless of suitability.
 
 ## marketing_info (url) [m]
-Location of marketing.tar file (tar of slides in /slides_vga)
+On a remote repository, all the slideshow pictures in /slides_vga of an OS need to be archived into a marketing.tar file, located by this url.
 
 ## os_info (url) [m]
-location of os.json file
+This must contain the location of the os.json file so that it can be downloaded for installation.
 
 ## os_name (string) [m]
-Name of the OS (no spaces) (same as name)
+This is the name that the OS will be referred as and will be displayed in the installation menu.  
+This is an important field as it is used as the default basename of other OS installation files, such as the icon filename, the main tar files, and some configuration files. Therefore it should be fairly short and consistent. It is best not to include spaces, but if any are necessary, they will be converted to underscores when used in a filename. It should be the same as the name in os.json.
 
 ## partition_setup (url) [o]
-location of partition_setup.sh script
+This must contain the location of the partition_setup.sh script, used to make the partitions suitable for multi-boot.
 
 ## partitions_info (url) [m]
-location of partitions.json
+This must contain the location of partitions.json so that it can be downloaded for installation.
 
 ## tarballs (url list) [m]
-list of URLs of tar file for each partition in order
+This must contain a list of URLs of the tar files for each partition in order.
 
 -----
 # Partition_setup.sh
