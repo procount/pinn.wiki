@@ -1,7 +1,10 @@
 
-This page describes the JSON formatted fields used in the various meta-files for an OS.
+This page describes the [JSON](https://en.wikipedia.org/wiki/JSON) formatted fields used in the various meta-files for an OS.
 Together, they describe the installation requirements for each OS to be installed by PINN. 
 For a summary, please see the [summary table](#summary-table) below. 
+
+[m] = Mandatory field
+[o] = Optional field
  
 # Metafiles
 [os.json](#osjson)  
@@ -28,13 +31,13 @@ The icon must be a 40x40 png file. The icon name is normally found by appending 
 ## release_date (string) [m]
 Date of release in "YYYY-MM-DD" format. If an OS is available from various sources (Sd card, USB, various internet repositories etc), PINN will use the release date to pick the latest one. If the same release date is available from different sources, local versions will be preferred over any remote versions for speed of installation.
 
-## supported_models (string list) [m]
+## supported_models (Array of strings) [m]
 A list of partial model names that are suitable. Each supported model string is compared against the current Raspberry Pi Model number to see if it is included as a sub-string. If it is, it is marked as being suitable. The user can override this using the show_all parameter in PINN to show all OSes regardless of suitability.
 
 ## feature_level (integer) [o] (deprecated)
 a decimal number representing a set of bit flags to indicate which RPI models were suitable. This is no longer used. Use supported_models instead.
 
-## supported_hex_revisions (quoted csv) [o] (deprecated) 
+## supported_hex_revisions (string of csv) [o] (deprecated) 
 a list of hex numbers representing the revisions of RPI models that were suitable. This is no longer used. Use supported_models instead.
 
 ## supports_backup (boolean/string) [m]
@@ -56,7 +59,7 @@ Version of this release. This is just for information.
 ## kernel (string) [o]
 Version of kernel used. Just for information
 
-## url (url) [o]
+## url (String containing url) [o]
 This provides the location of a webpage which will be displayed for further information on this OS, when the info button is clicked.
 
 ## username (string) [o]
@@ -81,7 +84,7 @@ This allows PINN to provide an estimate of installation time when installing.
 
 This file contains the detailed information about each partition of an OS, so that PINN may allocate enough space, create and format them.
 
-## partitions (Struct list) [m]
+## partitions (Array of objects) [m]
 The main entry in this file is "partitions" which is a list of structures, one for each partition. Each partition can contain the following fields.
 
 ## label (string) [m]
@@ -148,10 +151,10 @@ a list of hex numbers representing the revisions of RPI models that were suitabl
 ## release_date (string) [m]
 Date of release in "YYYY-MM-DD" format. If an OS is available from various sources (Sd card, USB, various internet repositories etc), PINN will use the release date to pick the latest one. If the same release date is available from different sources, local versions will be preferred over any remote versions for speed of installation.
 
-## supported_models (string list) [m]
+## supported_models (Array of strings) [m]
 A list of partial model names that are suitable. Each supported model string is compared against the current Raspberry Pi Model number to see if it is included as a sub-string. If it is, it is marked as being suitable. The user can override this using the show_all parameter in PINN to show all OSes regardless of suitability.
 
-## marketing_info (url) [m]
+## marketing_info (String containing url) [m]
 On a remote repository, all the slideshow pictures in /slides_vga of an OS need to be archived into a marketing.tar file, located by this url.
 
 ## os_info (url) [m]
@@ -161,13 +164,13 @@ This must contain the location of the os.json file so that it can be downloaded 
 This is the name that the OS will be referred as and will be displayed in the installation menu.  
 This is an important field as it is used as the default basename of other OS installation files, such as the icon filename, the main tar files, and some configuration files. Therefore it should be fairly short and consistent. It is best not to include spaces, but if any are necessary, they will be converted to underscores when used in a filename. It should be the same as the name in os.json.
 
-## partition_setup (url) [o]
+## partition_setup (String containing url) [o]
 This must contain the location of the partition_setup.sh script, used to make the partitions suitable for multi-boot.
 
-## partitions_info (url) [m]
+## partitions_info (String containing url) [m]
 This must contain the location of partitions.json so that it can be downloaded for installation.
 
-## tarballs (url list) [m]
+## tarballs (Array of strings containing URL) [m]
 This must contain a list of URLs of the tar files for each partition in order.
 
 -----
