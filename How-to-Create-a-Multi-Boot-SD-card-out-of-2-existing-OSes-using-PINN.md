@@ -65,6 +65,7 @@ $ cd /media/<username>/boot
 $ sudo bsdtar --numeric-owner --format gnutar -cpvf ~/os/Raspbian/boot.tar .
 $ cd /media/<username>/root   
 $ sudo find . -type s -exec rm {} \;
+$ sudo getfacl -s -R . >acl_permissions.pinn
 $ sudo bsdtar --numeric-owner --format gnutar --one-file-system -cpf ~/os/Raspbian/root.tar .
 $ cd ~/os/Raspbian   
 $ xz -9 -e boot.tar   
