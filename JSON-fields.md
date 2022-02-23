@@ -78,6 +78,22 @@ As the list of available OSes has increased, it has become increasingly harder t
 Sum of the partition tar file sizes (in bytes), excluding any metafiles.
 This allows PINN to provide an estimate of installation time when installing.
 
+# supports_usb_root (boolean) [o] Default=true
+
+Indicates that the rootfs of this OS can be installed to a USB device, but the boot partition must remain on the SD card. This allows OSes (or RPi models) that can't boot from a USB device to still benefit from having the rootfs on a faster USB device. If not true, the OS will be hidden when the target is a USB device.
+
+# supports_usb_boot (boolean) [o] Default=true
+
+Indicates that this OS can be booted from a USB device (this implies supports_usb_root is also true). If not true, the OS will be hidden when the target is a USB device.
+
+# supports_sda_root (boolean) [o] Default=true
+
+Some OSes cannot support referencing partitions by PARTUUID, which is needed for installation to a USB. However, they can be installed to USB if the partitions are referenced by device name, e.g. /dev/sda. This is a non-preferred method since the device may not always be referenced as /dev/sda if multiple USB devices are attached. This option means the same as `supports_usb_root` when using device references.
+
+# supports_sda_boot (boolean) [o] Default=true
+
+Some OSes cannot support referencing partitions by PARTUUID, which is needed for installation to a USB. However, they can be installed to USB if the partitions are referenced by device name, e.g. /dev/sda. This is a non-preferred method since the device may not always be referenced as /dev/sda if multiple USB devices are attached. This option means the same as `supports_usb_boot` when using device references.
+
 -----
 
 # partitions.json
