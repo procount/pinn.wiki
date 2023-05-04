@@ -117,4 +117,5 @@ When you boot into your new OS, the username should be configured and ssh enable
 If only one OS is installed there is no further use for PINN, it can be hidden by adding a file called autoboot.txt to PINN's boot partition. It should contain the line
 
 `boot_partition=6`
+
 Thereafter, your OS will boot as normal. If you need to use PINN again, just remove this file. Other options are available to configure PINN that can be found in README_PINN.md
