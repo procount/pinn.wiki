@@ -37,8 +37,8 @@ Copy userconf to the home directory of your RPi.
 cd ~
 wget http://downloads.sourceforge.net/project/pinn/pinn-lite.zip
 ```
-* delete contents of boot partition.
-Deleting the boot partition means the RPi will no longer boot until PINN is installed on the drive so this is the beginning of a dangerous period. The remaining OS will continue running without the boot partition.
+* Delete contents of boot partition.
+Deleting the boot partition means the RPi will no longer boot until PINN is installed on the drive, so this is the beginning of a dangerous period. The remaining OS will continue running without the boot partition temporarily until the next reboot.
 ```
 cd /boot
 sudo rm -rf *
@@ -125,4 +125,14 @@ If the above boot selector is not required e.g. if only one OS is installed and 
 `boot_partition=6`
 
 where '6' is the number of the partition to boot. Thereafter, your OS will boot as normal.  
-If you need to use PINN again, e.g. to backup your OS, restore it, install another etc. just remove this file. Other options are available to configure PINN that can be found in README_PINN.md.
+If you need to use PINN again, e.g. to backup your OS, restore it, install another etc. just remove this file. 
+
+# Some advanced variations
+
+* Most boot partitions are recommended to be at least 256MB these days, so if you have a particularly small OS to install, say <200MB, it would be possible to save it in the /os folder of PINN's partition so that it can be installed directly form the SD card instead of from the internet. Installation from USB drive could also be possible.
+
+* PINN's [noobsconfig](https://github.com/procount/noobsconfig)feature could be used to install the additional configuration parameters to your OS. It could install its own first boot scripts or be used in conjunction with OS embedded scripts from sdm, Rpi-Imager etc.
+
+* Using the `select` and `silentinstall` options, PINN can be configured to automatically install a selected OS on first boot for a completely automated solution. 
+
+* Please see [README_PINN.md](https://github.com/procount/pinn/blob/master/README_PINN.md) for Other options are available to configure PINN that can be found in .
