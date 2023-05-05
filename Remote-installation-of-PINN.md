@@ -20,9 +20,10 @@ The process below is not secure as it uses well known logins/password. It is pos
 
 # Process
 * In preparation for installing the new Raspberry OS headlessly, a userconf file should be generated with a username and password.
-At an appropriate linux command propmpt:
+At an appropriate linux command prompt:
 
 `echo 'pi:'>userconf;echo 'raspberry' | openssl passwd -6 -stdin>>userconf`
+
 If you don't have a suitable installation to create this you can copy the following to userconf:
 
 `pi:$6$NIA.rG1axw8pDRt2$tcsWMTfeVIJuPXJXGnc9a9YVM8o/GIOaK1m77nVGGOUARhBCZLmbTDQXlVeXosuPOQfpDN/crmcRDVP3u8TaL.`
