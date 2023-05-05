@@ -24,7 +24,7 @@ At an appropriate linux command prompt:
 
 `echo 'pi:'>userconf;echo 'raspberry' | openssl passwd -6 -stdin>>userconf`
 
-If you don't have a suitable installation to create this you can copy the following to userconf:
+You are advised to choose a different username/password. If you don't have a suitable installation to create this you can copy the following to userconf:
 
 `pi:$6$NIA.rG1axw8pDRt2$tcsWMTfeVIJuPXJXGnc9a9YVM8o/GIOaK1m77nVGGOUARhBCZLmbTDQXlVeXosuPOQfpDN/crmcRDVP3u8TaL.`
 
@@ -38,7 +38,7 @@ cd ~
 wget http://downloads.sourceforge.net/project/pinn/pinn-lite.zip
 ```
 * delete contents of boot partition.
-Deleting the boot partition means the RPi will no longer boot until PINN is installed on the drive so this is the beginning of a dangerous period. The remaining OS will continue running wihtout the boot partition.
+Deleting the boot partition means the RPi will no longer boot until PINN is installed on the drive so this is the beginning of a dangerous period. The remaining OS will continue running without the boot partition.
 ```
 cd /boot
 sudo rm -rf *
@@ -55,7 +55,7 @@ As this is a remote installation, it is important that PINN can connect to the n
 nano recovery.cmdline
 ```
 This file is equivalent to cmdline.txt in Raspberry Pi OS. Only the first line of text in this file is read.
-Add the following (without quotes) to the end of the single line of options: " ssh vncshare forcetrigger networktimeout=30". This will permit SSH and VNC connections to PINN
+Add the following (without quotes) to the end of the single line of options: " ssh vncshare forcetrigger networktimeout=30". This will permit SSH and VNC connections to PINN. Forcetrigger will force the PINN installation menu to be shown on each boot to ensure you maintain connectivity whilst the new OS is being installed. Forcetrigger can be removed once the system is working properly.
 
 * Copy userconf
 
@@ -81,15 +81,16 @@ On successful SSH connection, a tunnel from port 1234 on the local PC to port 59
 
 * Connect to PINN over VNC
 
-Use a suitable VNC client  (RealVNC, tightVNC etc) to connect to the localhost (127.0.0.1) port 1234 whcih shoudl then be tunneled to the RPi
+Use a suitable VNC client  (RealVNC, tightVNC etc) to connect to the localhost (127.0.0.1) port 1234 which should then be tunneled to the RPi
 
 * Install New OS to remote pi.
 
-For this example we will use Raspberry Pi OS (64-bit). Find it under the Minimal Tab, select its checkbox and click install. PINN will download the OS and install it directly the SD card. When it has installed, a dialog indicating "OSes installed successfully" is displayed. **DO NOT PRESS OK** at this stage otherwise you will lose connectivity. A couple of changes need to be made first...
+For this example we will use Raspberry Pi OS Lite (64-bit). It can be found under the Minimal Tab. Select its checkbox and click install. PINN will download the OS and install it directly to the SD card. When it has installed, a dialog indicating "OSes installed successfully" is displayed. **DO NOT PRESS OK** at this stage otherwise you will lose connectivity. A couple of changes need to be made first...
 
 * Edit Installation
 
-Swap to your SSH connection to PINN. This is a basic busybox ASH shell.
+Swap to your SSH connection to PINN. You will be in a basic busybox ASH shell. It is similar to BASH, but with not so many options.  
+To edit some files in the new OS partitions, we first need to mount its boot partition.
 
 ```
 cd /tmp
@@ -99,10 +100,11 @@ cd 6
 touch ssh
 cp /mnt/userconf .
 ```
+The ssh file will force Raspberry Pi OS to enable SSH and the userconf file will cause the new user to be configured on first boot.
 
 * Final OS configuration
 
-If there are any additional configurations you need to make to allow your OS to connect to your network, such as setting up wpa_supplicant.conf, static IP address etc, then this should be done now.
+If there are any additional configurations you need to make to allow your OS to connect to your network, such as setting up wpa_supplicant.conf, static IP address or setup particular video modes etc., then this should be done now.
 
 * Boot your new OS
 
@@ -116,8 +118,11 @@ When you boot into your new OS, the username should be configured and ssh enable
 
 * Hide PINN.
 
-If only one OS is installed there is no further use for PINN, it can be hidden by adding a file called autoboot.txt to PINN's boot partition. It should contain the line
+Once your OS(-es) are installed, the forcetrigger option of PINN can be removed to prevent the installation menu showing on each boot. Instead PINN will act as a boot manager to select which OS you wish to boot. After a programmable timeout, or if you only have one OS installed, the last booted OS will automatically boot.
+
+If the above boot selector is not required e.g. if only one OS is installed and there is no further use for PINN, it can be hidden by adding a file called autoboot.txt to PINN's boot partition. It should contain the line:
 
 `boot_partition=6`
 
-Thereafter, your OS will boot as normal. If you need to use PINN again, just remove this file. Other options are available to configure PINN that can be found in README_PINN.md
+where '6' is the number of the partition to boot. Thereafter, your OS will boot as normal.  
+If you need to use PINN again, e.g. to backup your OS, restore it, install another etc. just remove this file. Other options are available to configure PINN that can be found in README_PINN.md.
