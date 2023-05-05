@@ -64,6 +64,7 @@ Add the following (without quotes) to the end of the single line of options: " s
 * Reboot into PINN. (SD Card will be formatted)
 
 `sudo reboot`  
+
 After reboot, PINN will start. It will repartition the SD card, thus removing your previous OS and any other partitions that are present.
 Provided your router provides a DHCP server, or you have set up your network configuration according to your needs, PINN should connect to the network with the same IP address you used before. It may take a minute or two for ssh to become available, depending on the size of the SD card. Subsequent reboots will be quicker but it may still take up to 30 secs to connect.
 
@@ -74,7 +75,7 @@ From Linux, use:
 
 `ssh root@<ipaddress> -L 1234:localhost:5900`
 
-If using Windows Putty, enter the <IPaddress> and use port 22. Then in the connection/ssh/tunnels settings, add source port '1234', destination 'localhost:5900', check Local and Auto, then ADD this to the tunnel table. Now connect using the login root/raspberry
+If using Windows Putty, enter the IPaddress and use port 22. Then in the connection/ssh/tunnels settings, add source port '1234', destination 'localhost:5900', check Local and Auto, then ADD this to the tunnel table. Now connect using the login root/raspberry
 
 On successful SSH connection, a tunnel from port 1234 on the local PC to port 5900 on the remote RPi will have been established.
 
