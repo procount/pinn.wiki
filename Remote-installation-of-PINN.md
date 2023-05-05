@@ -135,4 +135,4 @@ If you need to use PINN again, e.g. to backup your OS, restore it, install anoth
 
 * Using the `select` and `silentinstall` options, PINN can be configured to automatically install a selected OS on first boot for a completely automated solution. 
 
-* Please see [README_PINN.md](https://github.com/procount/pinn/blob/master/README_PINN.md) for Other options are available to configure PINN that can be found in .
+* Please see [README_PINN.md](https://github.com/procount/pinn/blob/master/README_PINN.md) for other options and possibilities for using PINN.
