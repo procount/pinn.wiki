@@ -131,7 +131,7 @@ If you need to use PINN again, e.g. to backup your OS, restore it, install anoth
 
 * Most boot partitions are recommended to be at least 256MB these days, so if you have a particularly small OS to install, say <200MB, it would be possible to save it in the /os folder of PINN's partition so that it can be installed directly form the SD card instead of from the internet. Installation from USB drive could also be possible.
 
-* PINN's [noobsconfig](https://github.com/procount/noobsconfig)feature could be used to install the additional configuration parameters to your OS. It could install its own first boot scripts or be used in conjunction with OS embedded scripts from sdm, Rpi-Imager etc.
+* PINN's [noobsconfig](https://github.com/procount/noobsconfig) feature could be used to install the additional configuration parameters to your OS. It could install its own first boot scripts or be used in conjunction with OS embedded scripts from sdm, Rpi-Imager etc.
 
 * Using the `select` and `silentinstall` options, PINN can be configured to automatically install a selected OS on first boot for a completely automated solution. 
 
