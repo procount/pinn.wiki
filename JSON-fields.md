@@ -128,7 +128,7 @@ Specifies a particular partition number for a partition
 ## offset_in_sectors (integer) [o]
 Force a position to a specific offset in sectors from the beginning of the disk
 
-## emptyfs (boolean) [o]
+## empty_fs (boolean) [o]
 true = no tarball exists for this partition
 
 ## requires_label (boolean) [o]
