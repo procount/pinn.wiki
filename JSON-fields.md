@@ -243,7 +243,7 @@ If the script is suitable for use during restoration, then the second line of th
 | "partition_type"            | string         |    |         | o          | Hex code of partition type for parted. Only needed to override the default)                                 |
 | "requiresPartitionNumber"   | integer        |    |         | o          | Specifies a particular partition number for a partition                                                     |
 | "offset_in_sectors"         | integer        |    |         | o          | Force a position to a specific offset in sectors from the beginning of the disk                             |
-| "emptyfs"                   | boolean        |    |         | o          | true = no tarball exists for this partition                                                                 |
+| "empty_fs"                  | boolean        |    |         | o          | true = no tarball exists for this partition                                                                 |
 | "requires_label"            | boolean        |    |         | o          | true = Requires a specific partition label |
 | "sha512sum/sha256sum/sha1sum/md5sum"  | string     |    |         | o    | Checksum of partition's main file (.tar.xz), or URL of remote checksum file |
 | "active"                    | boolean        |    |         | o          | Marks the partition as active in the MBR                                                                    |
