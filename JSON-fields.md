@@ -122,8 +122,8 @@ Size of tarball (in MiB) before compression. This is typically also the total si
 ## partition_type (string) [o]
 Hex code of partition type for parted. (Only needed to override the default)
 
-## requiresPartitionNumber (integer) [o]
-Specifies a particular partition number for a partition
+## requires_partition_number (integer) [o]
+Specifies a particular partition number for a partition. Particularly useful for specifying primary partitions (2,3,4) or first OS (e.g. 6,7). Note that all partitions must be contiguous, so if this results in a gap, the partitioning will fail.
 
 ## offset_in_sectors (integer) [o]
 Force a position to a specific offset in sectors from the beginning of the disk
