@@ -94,6 +94,14 @@ Some OSes cannot support referencing partitions by PARTUUID, which is needed for
 
 Some OSes cannot support referencing partitions by PARTUUID, which is needed for installation to a USB. However, they can be installed to USB if the partitions are referenced by device name, e.g. /dev/sda. This is a non-preferred method since the device may not always be referenced as /dev/sda if multiple USB devices are attached. This option means the same as `supports_usb_boot` when using device references.
 
+## supports_nvme_root (boolean) [o] Default=true
+
+Indicates that the rootfs of this OS can be installed to an NVME device, but the boot partition must remain on the SD card. This allows OSes (or RPi models) that can't boot from an NVME device to still benefit from having the rootfs on a faster NVME device. If not true, the OS will be hidden when the target is an NVME device.
+
+## supports_nvme_boot (boolean) [o] Default=true
+
+Indicates that this OS can be booted from an NVME device (this implies supports_nvme_root is also true). If not true, the OS will be hidden when the target is an NVME device.
+
 -----
 
 # partitions.json
