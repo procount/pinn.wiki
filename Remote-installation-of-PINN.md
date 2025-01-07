@@ -55,7 +55,7 @@ As this is a remote installation, it is important that PINN can connect to the n
 nano recovery.cmdline
 ```
 This file is equivalent to cmdline.txt in Raspberry Pi OS. Only the first line of text in this file is read.
-Add the following (without quotes) to the end of the single line of options: " ssh vncshare forcetrigger networktimeout=30". This will permit SSH and VNC connections to PINN. Forcetrigger will force the PINN installation menu to be shown on each boot to ensure you maintain connectivity whilst the new OS is being installed. Forcetrigger can be removed once the system is working properly.
+Add the following (without quotes) to the end of the single line of options: ` ssh vncshare forcetrigger networktimeout=30`. This will permit SSH and VNC connections to PINN. Forcetrigger will force the PINN installation menu to be shown on each boot to ensure you maintain connectivity whilst the new OS is being installed. Forcetrigger can be removed once the system is working properly.
 
 * Copy userconf
 
