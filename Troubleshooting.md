@@ -28,7 +28,7 @@ If the problem can still not be identified, please post the following details in
 To capture the debug logs you can do the following:
 Press Ctrl-Alt-F2 to get to the recovery shell. Use the username:root password:raspberry.
 ```
-cd \tmp
+cd /tmp
 mount -o remount,rw /mnt
 cp debug /mnt/debug.txt
 dmesg >/mnt/dmesg.txt
